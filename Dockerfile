@@ -1,4 +1,4 @@
-# Node bae image
+# Node base image
 FROM node:18-alpine
 
 #Working directory
